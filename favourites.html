@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rolex Wishlist - Your Selection | Rolex&reg;</title>
+  <link rel="icon" type="image/png" href="https://i.pinimg.com/564x/9a/f7/f4/9af7f4025e5e5061c97817c03e182f4e.jpg" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+
+    body {
+
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      color: black;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .navbar {
+      background: linear-gradient(to right, #124c36, #175a3e);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      width: 100%;
+      color: white;
+      flex-wrap: wrap;
+      z-index: 10;
+    }
+
+    .navbar-logo {
+      height: 40px;
+      margin: 0 20px;
+    }
+
+
+    .navbar-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .navbar-links span {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      transition: color 0.3s;
+    }
+
+    .navbar-links span:hover {
+      color: lightgreen;
+    }
+
+    .navbar-links span a:hover {
+      color: lightgreen;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .navbar-links img {
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    .menu-icon {
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    .favourites-main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 75vh;
+      background: white;
+    }
+
+    .fav-title {
+      color: black;
+      font-weight: bold;
+      font-size: 2rem;
+      letter-spacing: 0.2em;
+      margin-top: 50px;
+      text-align: center;
+    }
+
+    .fav-bold {
+      font-weight: bold;
+      font-size: 4rem;
+      margin: 22px 0 32px 0;
+      text-align: center;
+      color: black;
+    }
+
+    .fav-desc {
+      font-size: 1.3rem;
+      color: black;
+      margin-bottom: 26px;
+      text-align: center;
+    }
+
+    .fav-link {
+      color: #145533;
+      font-weight: bold;
+      font-size: 1.1rem;
+      text-decoration: none;
+      margin-top: 14px;
+      display: inline-block;
+    }
+
+    .fav-link:hover {
+      text-decoration: underline;
+    }
+
+    .main-content {
+      width: 93vw;
+      max-width: 1400px;
+      margin: 55px auto 0 auto;
+    }
+
+    .fav-head {
+      font-size: 2rem;
+      font-weight: bold;
+      color: black;
+      margin-bottom: 6px;
+    }
+
+    .fav-desc {
+      font-size: 1.1rem;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .card-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      margin-bottom: 60px;
+    }
+
+    .watch-card {
+      background-color: #fafafa;
+      border-radius: 8px;
+      box-shadow: 0 1px 8px #ededed;
+      min-width: 340px;
+      max-width: 420px;
+      flex: 1;
+      padding: 30px 36px 38px 36px;
+      min-height: 330px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      transition: box-shadow 0.2s;
+    }
+
+    .watch-card:hover {
+      box-shadow: 0 3px 16px #d0d0d0;
+    }
+
+    .watch-heart {
+      position: absolute;
+      top: 22px;
+      left: 22px;
+      color: #267b61;
+      font-size: 1.3rem;
+    }
+
+    .watch-img {
+      height: 130px;
+      width: 200px;
+      display: block;
+      margin: 16px auto 10px auto;
+      object-fit: contain;
+      filter: drop-shadow(0 3px 25px #aaa);
+    }
+
+    .watch-title {
+      font-weight: bold;
+      font-size: 1.28rem;
+      margin-top: 26px;
+      margin-bottom: 8px;
+      color: black;
+    }
+
+    .watch-desc {
+      font-size: 1.07rem;
+      color: #444;
+    }
+
+
+    .fav-footer {
+      width: 100%;
+      margin-top: 60px;
+      text-align: left;
+    }
+
+    .fav-breadcrumb {
+      font-size: 1.02rem;
+      margin-left: 8vw;
+      margin-bottom: 22px;
+      color: #145533;
+    }
+
+    .fav-breadcrumb a {
+      text-decoration: none;
+      color: #145533;
+    }
+
+    .fav-breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-socials {
+      margin-left: 8vw;
+      margin-top: 32px;
+      display: flex;
+      gap: 25px;
+      font-size: 1.4rem;
+      align-items: center;
+      color: #145533;
+    }
+
+    .footer-socials a {
+      color: #145533;
+      text-decoration: none;
+    }
+
+    .footer-socials a:hover {
+      color: #267b61;
+    }
+
+    .footer-share-label {
+      font-weight: 600;
+      font-size: 1.13rem;
+      margin-right: 17px;
+      color: black;
+    }
+
+    @media (max-width: 800px) {
+      .fav-bold {
+        font-size: 2.7rem;
+      }
+
+      .fav-desc {
+        font-size: 1.1rem;
+      }
+
+      .fav-title {
+        font-size: 1.25rem;
+        margin-top: 25px;
+      }
+    }
+
+    @media (max-width: 1120px) {
+      .main-content {
+        width: 99vw;
+      }
+
+      .card-section {
+        flex-direction: column;
+      }
+
+      .watch-card {
+        max-width: 99vw;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .main-content {
+        width: 100vw;
+      }
+
+      .fav-breadcrumb {
+        margin-left: 2vw;
+      }
+
+      .footer-socials {
+        margin-left: 2vw;
+      }
+
+      .watch-card {
+        padding: 22px 7vw 28px 5vw;
+      }
+    }
+
+    .footer {
+      background: #f8f8f8;
+      padding: 50px 5vw 30px 5vw;
+      border-top: 1px solid #e5e5e5;
+      width: 100%;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+      max-width: 1500px;
+      margin: auto;
+    }
+
+    .footer-logo {
+      text-align: left;
+      min-width: 180px;
+    }
+
+    .footer-logo img {
+      height: 45px;
+      margin-bottom: 8px;
+    }
+
+    .footer-col {
+      flex: 1;
+      min-width: 170px;
+      max-width: 240px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .footer-title {
+      font-weight: bold;
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: #145533;
+    }
+
+    .footer-link {
+      color: #333;
+      font-size: 1.05rem;
+      margin-bottom: 7px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-link:hover {
+      color: #145533;
+      text-decoration: underline;
+    }
+
+    .footer-social {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #124c36;
+      font-size: 0.9rem;
+      margin-right: 14px;
+      cursor: pointer;
+    }
+
+    .footer-social img {
+      height: 20px;
+      width: 20px;
+    }
+
+    @media (max-width: 800px) {
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-col {
+        margin-top: 10px;
+      }
+
+      .footer-logo {
+        margin-bottom: 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar">
+    <span class="menu-icon">☰ Menu</span>
+    <img src="https://i.pinimg.com/564x/9a/f7/f4/9af7f4025e5e5061c97817c03e182f4e.jpg" alt="Rolex Logo"
+      class="navbar-logo" />
+    <div class="navbar-links">
+      <span>
+        <img src="https://img.icons8.com/ios-filled/24/ffffff/search--v1.png" alt="Search" />
+        <a href="./index.html">Search</a>
+      </span>
+      <span>
+        <img src="https://img.icons8.com/ios-filled/24/ffffff/marker.png" alt="Store Locator" />
+        <a href="./store-locator.html">Store locator</a>
+      </span>
+      <span style="color: lightgreen; font-weight: bold;">
+        <img src="https://img.icons8.com/ios-filled/24/ffffff/like.png" alt="Favourites" />
+        Favourites
+      </span>
+    </div>
+  </nav>
+
+  <div class="favourites-main">
+    <div class="fav-title">YOUR</div>
+    <div class="fav-bold">Favourites</div>
+    <div class="fav-desc">
+      Browse the online catalogue of watches and add your favourites to your
+      wishlist here.
+    </div>
+    <a href="#" class="fav-link">Find your Rolex &#x2794;</a>
+  </div>
+
+  <div class="main-content">
+    <div class="fav-head">Watches you may like</div>
+    <div class="fav-desc">
+      These watches have been selected for you to add to your list of
+      favourites.
+    </div>
+    <div class="card-section">
+      <div class="watch-card">
+        <div class="watch-heart">♡</div>
+        <div class="watch-title">Lady-Datejust</div>
+        <div class="watch-desc">Oyster, 28 mm, yellow gold and diamonds</div>
+        <img class="watch-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkKg3593P6Ln7j8Q5AzC2kOz2URMn3GwMRtsziDg8Zfhiolx-PC4uqfZUa7oodFEhercI&usqp=CAU"
+          alt="Lady-Datejust" />
+      </div>
+
+      <div class="watch-card">
+        <div class="watch-heart">♡</div>
+        <div class="watch-title">Submariner Date</div>
+        <div class="watch-desc">Oyster, 41 mm, Oystersteel</div>
+        <img class="watch-img"
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz_TxxK0S62jCH1xx3F3WCxHc65Z4BY4Uw_N3pImGR4ExoJPLUVLvY-lfmj7nJCE95RQg&usqp=CAU"
+          alt="Submariner Date" />
+      </div>
+
+      <div class="watch-card">
+        <div class="watch-heart">♡</div>
+        <div class="watch-title">Submariner Date</div>
+        <div class="watch-desc">Oyster, 41 mm, Oystersteel</div>
+        <img class="watch-img" src="https://m.media-amazon.com/images/I/515feo1K-ML._AC_UY1000_.jpg"
+          alt="Submariner Date" />
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcZBFTv4IJwrUExnEMECqAe6noVlLxuDIUJw&s"
+            alt="Rolex Crown Logo" />
+
+        </div>
+        <div class="footer-col">
+          <div class="footer-title">Rolex watches</div>
+          <a class="footer-link" href="#">New watches 2025</a>
+          <a class="footer-link" href="#">Find your Rolex</a>
+          <a class="footer-link" href="#">Configure your Rolex</a>
+          <a class="footer-link" href="#">Men's watches</a>
+          <a class="footer-link" href="#">Women's watches</a>
+          <a class="footer-link" href="#">Gold watches</a>
+          <div class="footer-title" style="margin-top:14px;">The collection</div>
+          <a class="footer-link" href="#">Air-King</a>
+          <a class="footer-link" href="#">Cosmograph Daytona</a>
+          <a class="footer-link" href="#">Datejust</a>
+          <a class="footer-link" href="#">Lady-Datejust</a>
+          <a class="footer-link" href="#">Day-Date</a>
+          <a class="footer-link" href="#">Explorer</a>
+          <a class="footer-link" href="#">GMT-Master II</a>
+          <a class="footer-link" href="#">Land-Dweller</a>
+          <a class="footer-link" href="#">Oyster Perpetual</a>
+          <a class="footer-link" href="#">Sea-Dweller</a>
+          <a class="footer-link" href="#">Deepsea</a>
+          <a class="footer-link" href="#">Sky-Dweller</a>
+          <a class="footer-link" href="#">Submariner</a>
+          <a class="footer-link" href="#">Yacht-Master</a>
+          <a class="footer-link" href="#">1908</a>
+          <div class="footer-title" style="margin-top:14px;">Watchmaking</div>
+          <a class="footer-link" href="#">At the core of excellence</a>
+          <a class="footer-link" href="#">Behind the seal</a>
+          <a class="footer-link" href="#">Rolex anatomy</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-title">The Rolex family</div>
+          <div class="footer-title" style="font-size: 1.11rem;">Rolex and sports</div>
+          <a class="footer-link" href="#">Tennis</a>
+          <a class="footer-link" href="#">Golf</a>
+          <a class="footer-link" href="#">Yachting</a>
+          <a class="footer-link" href="#">Motor sport</a>
+          <a class="footer-link" href="#">Equestrianism</a>
+          <div class="footer-title" style="margin-top:14px;">Perpetual Initiatives</div>
+          <a class="footer-link" href="#">Perpetual Planet Initiative</a>
+          <a class="footer-link" href="#">Perpetual Arts Initiative</a>
+          <div class="footer-title" style="margin-top:14px;">About Rolex</div>
+          <a class="footer-link" href="#">Sustainability</a>
+          <a class="footer-link" href="#">Behind the crown</a>
+          <a class="footer-link" href="#">History</a>
+          <div class="footer-title" style="margin-top:14px;">Buying a Rolex</div>
+          <a class="footer-link" href="#">Store locator</a>
+          <a class="footer-link" href="#">Buying a Rolex</a>
+          <a class="footer-link" href="#">Rolex Certified Pre-Owned</a>
+          <div class="footer-title" style="margin-top:14px;">Care and servicing</div>
+          <a class="footer-link" href="#">Service Centre locator</a>
+          <a class="footer-link" href="#">Watch care and service</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-title">Services</div>
+          <a class="footer-link" href="#">Frequently asked questions</a>
+          <a class="footer-link" href="#">Your favourites</a>
+          <a class="footer-link" href="#">File a report</a>
+          <a class="footer-link" href="#">Newsroom</a>
+          <div class="footer-title" style="font-size: 1.02rem; margin-top:14px;">Legal notice</div>
+          <a class="footer-link" href="#">Terms of use</a>
+          <a class="footer-link" href="#">Privacy notice</a>
+          <a class="footer-link" href="#">Cookies</a>
+          <div class="footer-title" style="font-size: 1.02rem; margin-top:14px;">Accessibility</div>
+          <a class="footer-link" href="#">Read our statement</a>
+          <div class="footer-title" style="font-size: 1.02rem; margin-top:14px;">Media</div>
+          <a class="footer-link" href="#">Wallpapers</a>
+          <a class="footer-link" href="#">Brochures</a>
+          <a class="footer-link" href="#">User guides</a>
+          <div class="footer-title" style="font-size: 1.02rem; margin-top:14px;">Official channels</div>
+          <span class="footer-social"><img src="https://i.pinimg.com/736x/20/9b/d8/209bd859c265e7ffc4bfeb75877b23f7.jpg"
+              alt="YouTube" />YouTube</span>
+          <span class="footer-social"><img
+              src="https://thumbs.dreamstime.com/b/instagram-logo-icon-rounded-square-camera-symbol-social-media-black-silhouette-instagram-logo-featuring-405543029.jpg"
+              alt="Instagram" />Instagram</span>
+          <span class="footer-social"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmOQT83dtIlgCmJiM8X08gAFfHSDkuxBXA1Q&s"
+              alt="Threads" />Threads</span>
+          <span class="footer-social"><img src="https://cdn-icons-png.flaticon.com/512/59/59439.png"
+              alt="Facebook" />Facebook</span>
+          <span class="footer-social"><img
+              src="https://www.vhv.rs/dpng/d/405-4051094_vector-linkedin-logo-svg-hd-png-download.png"
+              alt="LinkedIn" />LinkedIn</span>
+          <span class="footer-social"><img
+              src="https://thumbs.dreamstime.com/b/delhi-india-july-twitter-new-logo-white-background-vector-285096216.jpg"
+              alt="X" />X</span>
+          <span class="footer-social"><img src="https://cdn-icons-png.freepik.com/512/1051/1051329.png"
+              alt="Pinterest" />Pinterest</span>
+          <span class="footer-social"><img src="https://cdn-icons-png.flaticon.com/512/25/25438.png"
+              alt="Weibo" />Weibo</span>
+          <span class="footer-social"><img
+              src="https://e7.pngegg.com/pngimages/546/340/png-clipart-livechat-online-chat-logo-computer-icons-live-chat-miscellaneous-face-thumbnail.png"
+              alt="WeChat" />WeChat</span>
+          <span class="footer-social"><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu1RMSNeRWlpJ7Vyc9bd35yGEYd747xEbvrQ&s"
+              alt="Douyin" />Douyin</span>
+        </div>
+      </div>
+    </footer>
+
+</body>
+
+</html>

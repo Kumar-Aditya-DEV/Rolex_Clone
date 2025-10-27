@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Official Rolex Retailers - India</title>
+
+  <link rel="icon" type="image/png" href="https://i.pinimg.com/564x/9a/f7/f4/9af7f4025e5e5061c97817c03e182f4e.jpg" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      color: #222;
+      min-height: 100vh;
+    }
+
+    .navbar {
+      background: linear-gradient(90deg, #124c36 0%, #175a3e 100%);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      color: #fff;
+      flex-wrap: wrap;
+      z-index: 10;
+    }
+
+    .navbar-logo {
+      height: 40px;
+      margin: 0 20px;
+      display: block;
+    }
+
+    .navbar-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .navbar-links span {
+      cursor: pointer;
+      transition: color 0.3s;
+      display: flex;
+      align-items: center;
+    }
+
+    .navbar-links span:hover {
+      color: #90ee90;
+    }
+
+    .navbar-links span a:hover {
+      color: #90ee90;
+    }
+
+    .navbar-links img {
+      vertical-align: middle;
+      margin-right: 6px;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .menu-icon {
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    .container {
+      display: flex;
+      min-height: 80vh;
+      width: 100vw;
+    }
+
+    .store-list {
+      background: #fff;
+      width: 350px;
+      min-width: 260px;
+      padding: 28px 16px 16px 24px;
+      border-right: 1px solid #eee;
+      overflow-y: auto;
+      height: 100%;
+      box-sizing: border-box;
+    }
+
+    .filters-section {
+      margin-bottom: 22px;
+      font-size: 1.08rem;
+    }
+
+    .filters-section span {
+      display: flex;
+      align-items: center;
+      margin-bottom: 10px;
+      color: #145533;
+      font-weight: bold;
+    }
+
+    .filters-section img {
+      width: 18px;
+      height: 18px;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    .section-title {
+      font-weight: bold;
+      font-size: 1.4rem;
+      margin-bottom: 22px;
+      color: #222;
+    }
+
+    .store-item {
+      margin-bottom: 48px;
+    }
+
+    .store-name {
+      font-weight: bold;
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+      color: #222;
+    }
+
+    .store-address,
+    .store-city,
+    .store-country {
+      font-size: 1.05rem;
+      color: #555;
+      margin-bottom: 4px;
+    }
+
+    .map {
+      flex: 1;
+      min-width: 220px;
+      height: 100%;
+      position: relative;
+      display: flex;
+    }
+
+    .map iframe,
+    .map #mainMap {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      min-height: 520px;
+      display: block;
+    }
+
+    .footer {
+      background: #f8f8f8;
+      padding: 50px 5vw 30px 5vw;
+      border-top: 1px solid #e5e5e5;
+      width: 100%;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+      max-width: 1500px;
+      margin: auto;
+    }
+
+    .footer-logo {
+      text-align: left;
+      min-width: 180px;
+    }
+
+    .footer-logo img {
+      height: 45px;
+      margin-bottom: 8px;
+    }
+
+    .footer-col {
+      flex: 1;
+      min-width: 170px;
+      max-width: 240px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .footer-title {
+      font-weight: bold;
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: #145533;
+    }
+
+    .footer-link {
+      color: #333;
+      font-size: 1.05rem;
+      margin-bottom: 7px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-link:hover {
+      color: #145533;
+      text-decoration: underline;
+    }
+
+    .footer-socials-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-top: 10px;
+    }
+
+    .footer-social {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #222;
+      font-size: 1.05rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: color 0.3s;
+    }
+
+    .footer-social:hover {
+      color: #145533;
+      text-decoration: underline;
+    }
+
+    .footer-social img {
+      height: 20px;
+      vertical-align: middle;
+    }
+
+    @media (max-width: 900px) {
+      .footer-inner {
+        flex-direction: column;
+        gap: 18px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .footer {
+        padding: 28px 3vw 18px 3vw;
+      }
+
+      .footer-socials-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <span class="menu-icon">&#9776; Menu</span>
+    <img class="navbar-logo" src="https://i.pinimg.com/564x/9a/f7/f4/9af7f4025e5e5061c97817c03e182f4e.jpg"
+      alt="Rolex Crown Logo" />
+    <div class="navbar-links">
+      <span>
+        <img src="https://img.icons8.com/ios-filled/24/ffffff/search--v1.png" alt="Search" />
+        <a href="./index.html">Search</a>
+      </span>
+      <span style="color:#90ee90;font-weight:bold;">
+        <img src="https://img.icons8.com/ios-filled/24/ffffff/marker.png" alt="Store Locator" />
+        Store locator
+      </span>
+      <span>
+        <img src="https://img.icons8.com/ios-filled/24/ffffff/like.png" alt="Favourites" />
+        <a href="./favourites.html">Favourites</a>
+      </span>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="store-list">
+
+      <div class="filters-section">
+        <span><img src="https://images.seeklogo.com/logo-png/50/1/rolex-logo-png_seeklogo-507715.png"
+            alt="Rolex Marker" /> Rolex Retailer ●</span>
+        <span><img src="https://images.seeklogo.com/logo-png/50/1/rolex-logo-png_seeklogo-507715.png" alt="Certified" />
+          Rolex Certified
+          Pre-Owned</span>
+        <span><img src="https://images.seeklogo.com/logo-png/50/1/rolex-logo-png_seeklogo-507715.png" alt="Service" />
+          Service centre</span>
+      </div>
+      <div class="section-title">Results in India</div>
+
+      <div class="store-item">
+        <div class="store-name">André Laurent Joyeria</div>
+        <div class="store-address">La Quinta Centro Comercial, Carrera 36</div>
+        <div class="store-address">#49-45 Local 203, 2do piso - Fase II</div>
+        <div class="store-address">Bucaramanga</div>
+        <div class="store-city">Santander</div>
+        <div class="store-country">Colombia</div>
+        <div class="store-address">680003</div>
+      </div>
+
+      <div class="store-item">
+        <div class="store-name">Anton’s Fine Jewelry</div>
+        <div class="store-address">10675 Coursey Boulevard</div>
+        <div class="store-address">Baton Rouge</div>
+        <div class="store-address">Louisiana</div>
+        <div class="store-country">United States</div>
+        <div class="store-address">70816</div>
+      </div>
+
+    </div>
+    <div class="map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d16486.52042253428!2d83.03507008895458!3d25.320623824593252!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1761031547587!5m2!1sen!2sin"
+        allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcZBFTv4IJwrUExnEMECqAe6noVlLxuDIUJw&s"
+          alt="Rolex Crown Logo" />
+
+      </div>
+      <div class="footer-col">
+        <div class="footer-title">Rolex watches</div>
+        <a class="footer-link" href="#">New watches 2025</a>
+        <a class="footer-link" href="#">Find your Rolex</a>
+        <a class="footer-link" href="#">Configure your Rolex</a>
+        <a class="footer-link" href="#">Men's watches</a>
+        <a class="footer-link" href="#">Women's watches</a>
+        <a class="footer-link" href="#">Gold watches</a>
+        <div class="footer-title" style="margin-top:14px;">The collection</div>
+        <a class="footer-link" href="#">Air-King</a>
+        <a class="footer-link" href="#">Cosmograph Daytona</a>
+        <a class="footer-link" href="#">Datejust</a>
+        <a class="footer-link" href="#">Lady-Datejust</a>
+        <a class="footer-link" href="#">Day-Date</a>
+        <a class="footer-link" href="#">Explorer</a>
+        <a class="footer-link" href="#">GMT-Master II</a>
+        <a class="footer-link" href="#">Land-Dweller</a>
+        <a class="footer-link" href="#">Oyster Perpetual</a>
+        <a class="footer-link" href="#">Sea-Dweller</a>
+        <a class="footer-link" href="#">Deepsea</a>
+        <a class="footer-link" href="#">Sky-Dweller</a>
+        <a class="footer-link" href="#">Submariner</a>
+        <a class="footer-link" href="#">Yacht-Master</a>
+        <a class="footer-link" href="#">1908</a>
+        <div class="footer-title" style="margin-top:14px;">Watchmaking</div>
+        <a class="footer-link" href="#">At the core of excellence</a>
+        <a class="footer-link" href="#">Behind the seal</a>
+        <a class="footer-link" href="#">Rolex anatomy</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-title">The Rolex family</div>
+        <div class="footer-title" style="font-size: 1.11rem;">Rolex and sports</div>
+        <a class="footer-link" href="#">Tennis</a>
+        <a class="footer-link" href="#">Golf</a>
+        <a class="footer-link" href="#">Yachting</a>
+        <a class="footer-link" href="#">Motor sport</a>
+        <a class="footer-link" href="#">Equestrianism</a>
+        <div class="footer-title" style="margin-top:14px;">Perpetual Initiatives</div>
+        <a class="footer-link" href="#">Perpetual Planet Initiative</a>
+        <a class="footer-link" href="#">Perpetual Arts Initiative</a>
+        <div class="footer-title" style="margin-top:14px;">About Rolex</div>
+        <a class="footer-link" href="#">Sustainability</a>
+        <a class="footer-link" href="#">Behind the crown</a>
+        <a class="footer-link" href="#">History</a>
+        <div class="footer-title" style="margin-top:14px;">Buying a Rolex</div>
+        <a class="footer-link" href="#">Store locator</a>
+        <a class="footer-link" href="#">Buying a Rolex</a>
+        <a class="footer-link" href="#">Rolex Certified Pre-Owned</a>
+        <div class="footer-title" style="margin-top:14px;">Care and servicing</div>
+        <a class="footer-link" href="#">Service Centre locator</a>
+        <a class="footer-link" href="#">Watch care and service</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-title">Services</div>
+        <a class="footer-link" href="#">Frequently asked questions</a>
+        <a class="footer-link" href="#">Your favourites</a>
+        <a class="footer-link" href="#">File a report</a>
+        <a class="footer-link" href="#">Newsroom</a>
+        <div class="footer-title" style="font-size: 1.02rem; margin-top:14px;">Legal notice</div>
+        <a class="footer-link" href="#">Terms of use</a>
+        <a class="footer-link" href="#">Privacy notice</a>
+        <a class="footer-link" href="#">Cookies</a>
+        <div class="footer-title" style="font-size: 1.02rem; margin-top:14px;">Accessibility</div>
+        <a class="footer-link" href="#">Read our statement</a>
+        <div class="footer-title" style="font-size: 1.02rem; margin-top:14px;">Media</div>
+        <a class="footer-link" href="#">Wallpapers</a>
+        <a class="footer-link" href="#">Brochures</a>
+        <a class="footer-link" href="#">User guides</a>
+        <div class="footer-title" style="font-size: 1.02rem; margin-top:14px;">Official channels</div>
+        <span class="footer-social"><img src="https://i.pinimg.com/736x/20/9b/d8/209bd859c265e7ffc4bfeb75877b23f7.jpg"
+            alt="YouTube" />YouTube</span>
+        <span class="footer-social"><img
+            src="https://thumbs.dreamstime.com/b/instagram-logo-icon-rounded-square-camera-symbol-social-media-black-silhouette-instagram-logo-featuring-405543029.jpg"
+            alt="Instagram" />Instagram</span>
+        <span class="footer-social"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmOQT83dtIlgCmJiM8X08gAFfHSDkuxBXA1Q&s"
+            alt="Threads" />Threads</span>
+        <span class="footer-social"><img src="https://cdn-icons-png.flaticon.com/512/59/59439.png"
+            alt="Facebook" />Facebook</span>
+        <span class="footer-social"><img
+            src="https://www.vhv.rs/dpng/d/405-4051094_vector-linkedin-logo-svg-hd-png-download.png"
+            alt="LinkedIn" />LinkedIn</span>
+        <span class="footer-social"><img
+            src="https://thumbs.dreamstime.com/b/delhi-india-july-twitter-new-logo-white-background-vector-285096216.jpg"
+            alt="X" />X</span>
+        <span class="footer-social"><img src="https://cdn-icons-png.freepik.com/512/1051/1051329.png"
+            alt="Pinterest" />Pinterest</span>
+        <span class="footer-social"><img src="https://cdn-icons-png.flaticon.com/512/25/25438.png"
+            alt="Weibo" />Weibo</span>
+        <span class="footer-social"><img
+            src="https://e7.pngegg.com/pngimages/546/340/png-clipart-livechat-online-chat-logo-computer-icons-live-chat-miscellaneous-face-thumbnail.png"
+            alt="WeChat" />WeChat</span>
+        <span class="footer-social"><img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu1RMSNeRWlpJ7Vyc9bd35yGEYd747xEbvrQ&s"
+            alt="Douyin" />Douyin</span>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
