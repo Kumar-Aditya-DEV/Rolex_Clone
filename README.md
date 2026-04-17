@@ -1,6 +1,8 @@
 # ⌚ Rolex Clone
 
 This project is a frontend clone of the Rolex website, designed to replicate a premium luxury UI with attention to detail and styling.
+<br><br>
+<img width="1919" height="976" alt="image" src="https://github.com/user-attachments/assets/ffbf5960-a87f-4e10-bc20-4ad297a4e35a" />
 
 ---
 
